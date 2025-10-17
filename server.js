@@ -9,7 +9,7 @@ const Card = require('./models/Card');
 const app = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-app.use(cors({ origin: 'http://localhost:3000', credentials: true }));
+app.use(cors({ origin: 'https://gallery-cyan-mu.vercel.app/', credentials: true }));
 
 // MongoDB connection
 mongoose.connect('mongodb+srv://pradeepinform11:PradeePinform12@cluster0.zs3rqgg.mongodb.net/gallery')
